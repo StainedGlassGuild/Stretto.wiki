@@ -1,6 +1,4 @@
-# About Stretto layering
 Allo
-# Dependency charts
 
 ## Future layering
 - Move Utils library out of Stretto repository
