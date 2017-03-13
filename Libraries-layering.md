@@ -1,8 +1,4 @@
-Allo
-
-## Future layering
-- Move Utils library out of Stretto repository
-[[https://github.com/FXGuild/Stretto/blob/master/Wiki/Layering/layering_v4_X.X.X.X.png]]
+dwadwad
 
 ## Since 0.0.0.14 [v3]
 - Add Analysis and PluginAPI libraries
