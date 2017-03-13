@@ -1,4 +1,12 @@
-dwadwad
+Each box in the diagram represents a project. Projects can be separated into three categories based on by the type of file created when compiling the project:
+
+### Executables (.exe)
+Standalone Windows applications.
+
+#### GUI
+The main Stretto application. This is where the user can browse midi files and run music analysis/generation.
+
+#### Test
 
 ## Since 0.0.0.14 [v3]
 - Add Analysis and PluginAPI libraries
