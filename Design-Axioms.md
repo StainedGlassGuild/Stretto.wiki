@@ -1,7 +1,7 @@
 ***
 
 1. Projects
-   1. Everything that takes place in a Stretto application happens within the context of a **project**.
+   1. Everything that takes place in the application happens within the context of a **project**.
    1. **Projects** are self-contained*.
    1. Only one **project** can be opened at a time.
    1. **Projects** may be saved on disk as single `*.strettoprj` files.
