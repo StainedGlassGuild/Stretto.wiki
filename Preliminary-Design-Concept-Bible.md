@@ -11,7 +11,7 @@ The purpose of this document is to give the big picture of how Stretto might wor
 
       \* **Projects** also contain some descriptive meta data and configuration  
       ** **Projects** actually share **builtin plugins**
-***
+
 1. Processes
    1. Only one **process** can be active at a time.
    1. **Processes** are basically execution graphs where nodes represents **modules** and vertices represents the flow of **profiled musical structures**.
