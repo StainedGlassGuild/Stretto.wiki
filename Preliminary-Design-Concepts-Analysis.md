@@ -4,8 +4,8 @@
    1. Everything that takes place in the application happens within the context of a **project**.
    1. A **project** is basically a collection of **processes***.
    1. **Projects** are self-contained**.
-   1. Only one **project** can be opened at a time.
-   \* Projects also contain some descriptive metadata and configuration
+   1. Only one **project** can be opened at a time.  
+   \* Projects also contain some descriptive metadata and configuration  
    ** Projects actually share builtin **plugins**
 
 1. Process
