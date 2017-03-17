@@ -8,7 +8,7 @@
    \* Projects also contain some descriptive metadata and configuration
    ** Projects actually share builtin **plugins**
 
- 1. Process
+1. Process
    1. Only one **process** can be the **active process** at a time.
    1. **Processes** are basically execution graphs where nodes represents **modules** and vertices represents the **flow** of **profiled musical structures**.
    1. **Processes** may contain **modules** consisting of other **processes** (**sub-process modules**), including itself.
